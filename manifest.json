@@ -1,7 +1,7 @@
 {
     "name": "gift_exchange",
     "short_name": "gift_exchange",
-    "start_url": "/gift_exchange/",
+    "start_url": "/./",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
